@@ -1,6 +1,6 @@
 package Views;
 
-import Models.Producto;
+import Models.ResultadoDescuento;
 
 public class ConsoleView {
 
@@ -11,13 +11,11 @@ public class ConsoleView {
         System.out.println();
     }
 
-    public void mostrarProducto(Producto producto) {
-        System.out.println("Producto: " + producto.getNombre());
-        System.out.println("Precio Base: $" + String.format("%.2f", producto.getPrecioBase()));
-    }
-
-    public void mostrarPrecioConDescuento(Producto producto) {
-        System.out.println("Precio Final: $" + String.format("%.2f", producto.calcularPrecioFinal()));
+    public void mostrarResultado(ResultadoDescuento resultado) {
+        System.out.println("Producto: " + resultado.getNombreProducto());
+        System.out.println("Precio Base: $" + String.format("%.2f", resultado.getPrecioBase()));
+        System.out.println("Descuento aplicado: " + resultado.getTipoDescuento());
+        System.out.println("Precio Final: $" + String.format("%.2f", resultado.getPrecioFinal()));
     }
 
     public void mostrarSeparador() {
